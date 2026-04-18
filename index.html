@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MosaicArt – Producción & Venta de Mosaicos</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Sans:wght@300;400;500;700&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav class="nav" id="nav">
+    <div class="nav__logo">
+      <span class="nav__logo-icon">◈</span>
+      <span>MOSAICART</span>
+    </div>
+    <button class="nav__burger" id="burger" aria-label="Menú">
+      <span></span><span></span><span></span>
+    </button>
+    <ul class="nav__links" id="navLinks">
+      <li><a href="#nosotros">Nosotros</a></li>
+      <li><a href="#productos">Productos</a></li>
+      <li><a href="#proceso">Proceso</a></li>
+      <li><a href="#galeria">Galería</a></li>
+      <li><a href="#contacto" class="nav__cta">Cotizar</a></li>
+    </ul>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero__grid-bg"></div>
+    <div class="hero__content">
+      <p class="hero__eyebrow">DESDE 1995 · BUENOS AIRES</p>
+      <h1 class="hero__title">ARTE QUE<br/><span class="hero__title--accent">PERDURA</span><br/>EN PIEDRA</h1>
+      <p class="hero__sub">Producimos y vendemos mosaicos de alta calidad para arquitectura, diseño interior y obra pública.</p>
+      <div class="hero__actions">
+        <a href="#productos" class="btn btn--primary">Ver Catálogo</a>
+        <a href="#proceso" class="btn btn--ghost">Nuestro Proceso</a>
+      </div>
+    </div>
+    <div class="hero__mosaic-preview">
+      <div class="mosaic-grid" id="mosaicGrid"></div>
+    </div>
+  </section>
+
+  <!-- STATS -->
+  <section class="stats">
+    <div class="stats__inner">
+      <div class="stats__item">
+        <span class="stats__num" data-target="28">0</span><span class="stats__unit">+</span>
+        <p>Años de experiencia</p>
+      </div>
+      <div class="stats__item">
+        <span class="stats__num" data-target="1200">0</span><span class="stats__unit">+</span>
+        <p>Proyectos realizados</p>
+      </div>
+      <div class="stats__item">
+        <span class="stats__num" data-target="340">0</span><span class="stats__unit">+</span>
+        <p>Diseños disponibles</p>
+      </div>
+      <div class="stats__item">
+        <span class="stats__num" data-target="15">0</span><span class="stats__unit"></span>
+        <p>Países de exportación</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- NOSOTROS -->
+  <section class="about" id="nosotros">
+    <div class="about__deco">MOSAICOS</div>
+    <div class="container about__inner">
+      <div class="about__text">
+        <p class="label">QUIÉNES SOMOS</p>
+        <h2>Tradición artesanal con<br/><em>precisión industrial</em></h2>
+        <p>En MosaicArt combinamos técnicas centenarias con maquinaria de vanguardia para crear piezas únicas. Cada mosaico es el resultado de un proceso riguroso de selección de materiales, pigmentación y cocción controlada.</p>
+        <p>Trabajamos con arquitectos, decoradores y constructoras de todo el país, ofreciendo soluciones personalizadas para cada proyecto.</p>
+        <a href="#contacto" class="btn btn--primary">Hablar con un experto</a>
+      </div>
+      <div class="about__tiles">
+        <div class="tile-showcase">
+          <div class="tile tile--lg tile--orange"></div>
+          <div class="tile tile--sm tile--black"></div>
+          <div class="tile tile--md tile--gray"></div>
+          <div class="tile tile--sm tile--yellow"></div>
+          <div class="tile tile--md tile--white"></div>
+          <div class="tile tile--lg tile--dark"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PRODUCTOS -->
+  <section class="products" id="productos">
+    <div class="container">
+      <p class="label label--light">CATÁLOGO</p>
+      <h2 class="section-title section-title--light">Nuestras<br/>Colecciones</h2>
+      <div class="products__grid">
+        <article class="prod-card prod-card--featured">
+          <div class="prod-card__img prod-card__img--1"></div>
+          <div class="prod-card__body">
+            <span class="prod-card__tag">MÁS VENDIDO</span>
+            <h3>Mosaico Clásico Hidráulico</h3>
+            <p>Piezas 20×20 cm con motivos geométricos tradicionales. Ideal para pisos y paredes.</p>
+            <a href="#contacto" class="btn btn--sm">Consultar precio</a>
+          </div>
+        </article>
+        <article class="prod-card">
+          <div class="prod-card__img prod-card__img--2"></div>
+          <div class="prod-card__body">
+            <h3>Mosaico Veneciano</h3>
+            <p>Teselas de vidrio para interiores de lujo, piscinas y fachadas contemporáneas.</p>
+            <a href="#contacto" class="btn btn--sm btn--outline">Consultar precio</a>
+          </div>
+        </article>
+        <article class="prod-card">
+          <div class="prod-card__img prod-card__img--3"></div>
+          <div class="prod-card__body">
+            <h3>Mosaico Rústico Artesanal</h3>
+            <p>Acabados irregulares y texturas únicas para proyectos de diseño diferencial.</p>
+            <a href="#contacto" class="btn btn--sm btn--outline">Consultar precio</a>
+          </div>
+        </article>
+        <article class="prod-card">
+          <div class="prod-card__img prod-card__img--4"></div>
+          <div class="prod-card__body">
+            <h3>Mosaico Exterior Industrial</h3>
+            <p>Alta resistencia a la intemperie, rayos UV y tráfico pesado. Para obra pública.</p>
+            <a href="#contacto" class="btn btn--sm btn--outline">Consultar precio</a>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROCESO -->
+  <section class="process" id="proceso">
+    <div class="container">
+      <p class="label">CÓMO TRABAJAMOS</p>
+      <h2 class="section-title">Del diseño<br/>a la <em>instalación</em></h2>
+      <div class="process__steps">
+        <div class="step">
+          <div class="step__num">01</div>
+          <div class="step__content">
+            <h3>Consulta & Diseño</h3>
+            <p>Analizamos tu proyecto y desarrollamos prototipos digitales antes de producir.</p>
+          </div>
+        </div>
+        <div class="step__arrow">→</div>
+        <div class="step">
+          <div class="step__num">02</div>
+          <div class="step__content">
+            <h3>Producción</h3>
+            <p>Fabricación controlada con pigmentos naturales y materiales certificados.</p>
+          </div>
+        </div>
+        <div class="step__arrow">→</div>
+        <div class="step">
+          <div class="step__num">03</div>
+          <div class="step__content">
+            <h3>Control de Calidad</h3>
+            <p>Cada pieza pasa por inspección dimensional, cromática y de resistencia.</p>
+          </div>
+        </div>
+        <div class="step__arrow">→</div>
+        <div class="step">
+          <div class="step__num">04</div>
+          <div class="step__content">
+            <h3>Entrega & Soporte</h3>
+            <p>Logística a todo el país con asesoramiento técnico para la instalación.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- GALERÍA -->
+  <section class="gallery" id="galeria">
+    <div class="container">
+      <p class="label label--light">PROYECTOS</p>
+      <h2 class="section-title section-title--light">Galería de<br/>Realizaciones</h2>
+    </div>
+    <div class="gallery__strip" id="galleryStrip">
+      <div class="gallery__item gal--1"><span>Hotel Palermo, CABA</span></div>
+      <div class="gallery__item gal--2"><span>Residencia Nordelta</span></div>
+      <div class="gallery__item gal--3"><span>Museo Bellas Artes Rosario</span></div>
+      <div class="gallery__item gal--4"><span>Mall Córdoba Centro</span></div>
+      <div class="gallery__item gal--5"><span>Spa Mendoza</span></div>
+    </div>
+  </section>
+
+  <!-- CONTACTO -->
+  <section class="contact" id="contacto">
+    <div class="container contact__inner">
+      <div class="contact__text">
+        <p class="label">CONTACTO</p>
+        <h2>¿Tenés un<br/><em>proyecto</em>?<br/>Hablemos.</h2>
+        <ul class="contact__info">
+          <li>📍 Av. de los Industriales 2140, La Matanza</li>
+          <li>📞 (011) 4780-3300</li>
+          <li>✉️ ventas@mosaicart.com.ar</li>
+          <li>🕗 Lun–Vie 8:00–18:00 · Sáb 9:00–13:00</li>
+        </ul>
+      </div>
+      <form class="contact__form" id="contactForm" novalidate>
+        <div class="form-group">
+          <input type="text" id="name" placeholder="Nombre y apellido" required />
+          <label for="name">Nombre</label>
+        </div>
+        <div class="form-group">
+          <input type="email" id="email" placeholder="tu@email.com" required />
+          <label for="email">Email</label>
+        </div>
+        <div class="form-group">
+          <input type="text" id="phone" placeholder="+54 11 …" />
+          <label for="phone">Teléfono</label>
+        </div>
+        <div class="form-group">
+          <select id="tipo">
+            <option value="">Tipo de consulta</option>
+            <option>Compra minorista</option>
+            <option>Compra mayorista</option>
+            <option>Diseño personalizado</option>
+            <option>Instalación</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <textarea id="message" rows="4" placeholder="Contanos tu proyecto…" required></textarea>
+          <label for="message">Mensaje</label>
+        </div>
+        <button type="submit" class="btn btn--primary btn--full">Enviar consulta →</button>
+        <p class="form__success" id="formSuccess">¡Mensaje enviado! Te contactamos pronto.</p>
+      </form>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div class="footer__brand">
+        <span class="nav__logo-icon">◈</span> MOSAICART
+        <p>Arte y durabilidad en cada pieza.</p>
+      </div>
+      <div class="footer__links">
+        <a href="#nosotros">Nosotros</a>
+        <a href="#productos">Productos</a>
+        <a href="#proceso">Proceso</a>
+        <a href="#galeria">Galería</a>
+        <a href="#contacto">Contacto</a>
+      </div>
+      <p class="footer__legal">© 2024 MosaicArt S.A. · Todos los derechos reservados</p>
+    </div>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>
